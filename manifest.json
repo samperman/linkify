@@ -9,14 +9,6 @@
     "content_category": null,
     "has_parameters": false
   },
-  "python": {
-    "version": "3.8.17",
-    "package_manager": {
-      "name": "pip",
-      "version": "23.0.1",
-      "package_file": "requirements.txt"
-    }
-  },
   "packages": {
     "Matrix": {
       "Source": "CRAN",
@@ -1055,9 +1047,6 @@
     },
     "linkify.py": {
       "checksum": "93999cdf7fc4097057d160f97dfe35ea"
-    },
-    "requirements.txt": {
-      "checksum": "15dacb9d5998a74647a8e833dacf3280"
     }
   },
   "users": null

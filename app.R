@@ -8,7 +8,6 @@
 #
 
 library(shiny)
-library(reticulate)
 
 # Define UI for application that draws a histogram
 ui <- fluidPage(
@@ -33,8 +32,7 @@ ui <- fluidPage(
 server <- function(input, output) {
 
     output$python <- renderTable({
-      source_python("linkify.py")
-      linkify(input$linkify)
+      data.frame(input = input$linkify)
     })
 }
 
